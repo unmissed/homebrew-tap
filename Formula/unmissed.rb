@@ -1,25 +1,25 @@
 class Unmissed < Formula
-  desc "Send the webhooks Unmissed receives to the app on your machine."
+  desc "Unmissed from your terminal: send webhooks to your app, find and resend them, and set up sources."
   homepage "https://unmissed.dev"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.1.0/unmissed-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "994d07fcd960366e7a58c4618cf0943e08bc9007cadef7dadd260b5ba45e76b7"
+      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.2.0/unmissed-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "bd81323ee082f7ca46c86df482ab3d1daf0bdc490990f25b80d376b0f6684feb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.1.0/unmissed-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "193528ea130202fa5e97cd7ff4a399e3cc5b8ba539223d21ba12208f03e42fe3"
+      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.2.0/unmissed-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "780c216c186cd98c96b64e54397e778af7cabccd9fdd9f1979bddf1a255ce263"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.1.0/unmissed-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "d2f7245f08a3e395766636290809e110f4b60b533786c03c8d0973b1323e6d56"
+      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.2.0/unmissed-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "d0c83e77ff48dd5e714befb1deaec13feaec40fccef00c7a332c808225549dac"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.1.0/unmissed-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "77cdd8a8fc471680ce170a6e65e9a890440bebd1a735047cfda81696b641ce3e"
+      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.2.0/unmissed-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "e985ca1ac25e03d1cdf4094f35ef0543b04f496cd44289e0ff8e3f9630dffa5e"
     end
   end
   license "MIT"
