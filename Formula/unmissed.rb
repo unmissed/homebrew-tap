@@ -1,25 +1,25 @@
 class Unmissed < Formula
   desc "Unmissed from your terminal: send webhooks to your app, find and resend them, and set up sources."
   homepage "https://unmissed.dev"
-  version "0.2.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.2.0/unmissed-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "bd81323ee082f7ca46c86df482ab3d1daf0bdc490990f25b80d376b0f6684feb"
+      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.3.0/unmissed-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "a1e424fecd24f196ca54e419b0213414e11df2508cefde289c449ad738ac976d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.2.0/unmissed-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "780c216c186cd98c96b64e54397e778af7cabccd9fdd9f1979bddf1a255ce263"
+      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.3.0/unmissed-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "fd90ac94b3899e71fc6f0271d87e5fd0105d43b471349ee9e03db7835b614d8b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.2.0/unmissed-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "d0c83e77ff48dd5e714befb1deaec13feaec40fccef00c7a332c808225549dac"
+      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.3.0/unmissed-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "32dd8df5e51633b5d7b833d7a0d9fcab840db12cddddd16dbbad3f2b5a1d4c18"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.2.0/unmissed-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "e985ca1ac25e03d1cdf4094f35ef0543b04f496cd44289e0ff8e3f9630dffa5e"
+      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.3.0/unmissed-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "1c0fe96b1f294f9100f015e38cfb2f69c300a18f4474538307e6e5968ff589fa"
     end
   end
   license "MIT"
