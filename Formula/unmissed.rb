@@ -1,39 +1,34 @@
 class Unmissed < Formula
   desc "Unmissed from your terminal: send webhooks to your app, find and resend them, and set up sources."
-  homepage "https://unmissed.dev"
-  version "0.3.0"
+  homepage "https://unmissed.dev/docs/cli"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.3.0/unmissed-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "a1e424fecd24f196ca54e419b0213414e11df2508cefde289c449ad738ac976d"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.3.0/unmissed-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "fd90ac94b3899e71fc6f0271d87e5fd0105d43b471349ee9e03db7835b614d8b"
+      url "https://github.com/unmissed/cli/releases/download/v0.4.0/unmissed-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "29ce8b6118e311c5e524902978239fb4c63c4cc6edfa01b71bd6eb39f355ea4c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.3.0/unmissed-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "32dd8df5e51633b5d7b833d7a0d9fcab840db12cddddd16dbbad3f2b5a1d4c18"
+      url "https://github.com/unmissed/cli/releases/download/v0.4.0/unmissed-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "fb5c249f199ce60ac1f2ed096aadebf4c86cf9733351effee6a66adbbf6ff329"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/unmissed/unmissed/releases/download/unmissed-cli-v0.3.0/unmissed-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "1c0fe96b1f294f9100f015e38cfb2f69c300a18f4474538307e6e5968ff589fa"
+      url "https://github.com/unmissed/cli/releases/download/v0.4.0/unmissed-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "1cdd0931a7778d8673bbbee8171b7dc8665d990f5e962dad341435b4510fb5f7"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":               {},
-    "aarch64-unknown-linux-gnu":          {},
+    "aarch64-apple-darwin": {},
+    "aarch64-unknown-linux-gnu": {},
     "aarch64-unknown-linux-musl-dynamic": {},
-    "aarch64-unknown-linux-musl-static":  {},
-    "x86_64-apple-darwin":                {},
-    "x86_64-unknown-linux-gnu":           {},
-    "x86_64-unknown-linux-musl-dynamic":  {},
-    "x86_64-unknown-linux-musl-static":   {},
-  }.freeze
+    "aarch64-unknown-linux-musl-static": {},
+    "x86_64-unknown-linux-gnu": {},
+    "x86_64-unknown-linux-musl-dynamic": {},
+    "x86_64-unknown-linux-musl-static": {}
+  }
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"
@@ -52,9 +47,6 @@ class Unmissed < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "unmissed"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "unmissed"
     end
     if OS.linux? && Hardware::CPU.arm?
