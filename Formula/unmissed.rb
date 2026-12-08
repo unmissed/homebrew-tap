@@ -1,19 +1,19 @@
 class Unmissed < Formula
   desc "Unmissed from your terminal: send webhooks to your app, find and resend them, and set up sources."
   homepage "https://unmissed.dev/docs/cli"
-  version "0.5.3"
+  version "0.5.4"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/unmissed/cli/releases/download/v0.5.3/unmissed-cli-aarch64-apple-darwin.tar.xz"
-    sha256 "27c2df8e648370a351aae7177e3e67ba3bfb163a74a57ba97739fa6cbb1d18b8"
+    url "https://github.com/unmissed/cli/releases/download/v0.5.4/unmissed-cli-aarch64-apple-darwin.tar.xz"
+    sha256 "acc57a9f45d7c4cfa13325921a36c0380ba7c7d8054f4bfa27c3d83ed190ba2e"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/unmissed/cli/releases/download/v0.5.3/unmissed-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "da466035de1e8eb14caae4fb8b63b14b8ee92752b89b53b44e8f657a4d53775e"
+      url "https://github.com/unmissed/cli/releases/download/v0.5.4/unmissed-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "8be2df3e95d587321ac4530667caeaa5999bbc1bff0f4783129f02b276acbd0f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/unmissed/cli/releases/download/v0.5.3/unmissed-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "a502cfb37410a36a3f5c45823a199c75e1f90b853cdcb2e88769a6fb05776f66"
+      url "https://github.com/unmissed/cli/releases/download/v0.5.4/unmissed-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "f8965e5e8f65fa0fdb245ced17b00d73fd536515d3dc8bed3a9f53c459778638"
     end
   end
   license "MIT"
