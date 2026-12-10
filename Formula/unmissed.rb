@@ -1,32 +1,34 @@
 class Unmissed < Formula
   desc "Unmissed from your terminal: send webhooks to your app, find and resend them, and set up sources."
   homepage "https://unmissed.dev/docs/cli"
-  version "0.5.4"
-  if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/unmissed/cli/releases/download/v0.5.4/unmissed-cli-aarch64-apple-darwin.tar.xz"
-    sha256 "acc57a9f45d7c4cfa13325921a36c0380ba7c7d8054f4bfa27c3d83ed190ba2e"
+  version "0.5.5"
+  if OS.mac?
+    if Hardware::CPU.arm?
+      url "https://github.com/unmissed/cli/releases/download/v0.5.5/unmissed-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "414357a74084e389fcc9b95918d5c00c1d6f09e6cad08bc8d314e64f852c763d"
+    end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/unmissed/cli/releases/download/v0.5.4/unmissed-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "8be2df3e95d587321ac4530667caeaa5999bbc1bff0f4783129f02b276acbd0f"
+      url "https://github.com/unmissed/cli/releases/download/v0.5.5/unmissed-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "6ba103cad3877a78066e0871477c154e970f9a1f60eee8b66f82e1bb052aec5b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/unmissed/cli/releases/download/v0.5.4/unmissed-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "f8965e5e8f65fa0fdb245ced17b00d73fd536515d3dc8bed3a9f53c459778638"
+      url "https://github.com/unmissed/cli/releases/download/v0.5.5/unmissed-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "eae8486595717aa57aa6f672c709359bb8f788e9d722469c437ef5413ca60e3b"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":               {},
-    "aarch64-unknown-linux-gnu":          {},
+    "aarch64-apple-darwin": {},
+    "aarch64-unknown-linux-gnu": {},
     "aarch64-unknown-linux-musl-dynamic": {},
-    "aarch64-unknown-linux-musl-static":  {},
-    "x86_64-unknown-linux-gnu":           {},
-    "x86_64-unknown-linux-musl-dynamic":  {},
-    "x86_64-unknown-linux-musl-static":   {},
-  }.freeze
+    "aarch64-unknown-linux-musl-static": {},
+    "x86_64-unknown-linux-gnu": {},
+    "x86_64-unknown-linux-musl-dynamic": {},
+    "x86_64-unknown-linux-musl-static": {}
+  }
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"
